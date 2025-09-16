@@ -1,0 +1,2 @@
+Laptop,Gaming Laptop,L628,1200.48
+Keyboard,Wireless Keyboard,J729,25.99
